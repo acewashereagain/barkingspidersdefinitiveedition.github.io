@@ -1,17 +1,5 @@
 [
   {
-    "id": "3d-flight-simulator",
-    "title": "3D Flight Simulator",
-    "path": "games/3D-flight-simulator.html",
-    "category": "Simulation",
-    "tags": [
-      "flying",
-      "planes"
-    ],
-    "thumbnail": "",
-    "added": "2026-12-19"
-  },
-  {
     "id": "balatro",
     "title": "Balatro",
     "path": "games/balatro.html",
@@ -31,28 +19,6 @@
     "tags": [
       "poker",
       "mod"
-    ],
-    "thumbnail": "",
-    "added": "2026-12-19"
-  },
-  {
-    "id": "bank-robbery-2",
-    "title": "Bank Robbery 2",
-    "path": "games/bank-robbery-2.html",
-    "category": "Action",
-    "tags": [
-      "heist"
-    ],
-    "thumbnail": "",
-    "added": "2026-12-19"
-  },
-  {
-    "id": "bank-robbery-3",
-    "title": "Bank Robbery 3",
-    "path": "games/bank-robbery-3.html",
-    "category": "Action",
-    "tags": [
-      "heist"
     ],
     "thumbnail": "",
     "added": "2026-12-19"
