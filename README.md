@@ -35,3 +35,7 @@ Push to GitHub, then in the Amplify console choose Create new app, GitHub, and y
 - GitHub rejects files over 100 MB and warns above 50 MB. The manifest script prints a warning for any game that large.
 - Press `/` on the home screen to jump to search. Esc exits fullscreen.
 - To show the game name in the browser tab, set `setTabTitle: true` at the top of `js/app.js`.
+
+
+
+- Claude Sonnet 5.5 Medium
