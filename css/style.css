@@ -1,0 +1,94 @@
+:root {
+  --bg: #e8ecf4;
+  --surface: #ffffff;
+  --ink: #181b3a;
+  --muted: #5b6085;
+  --line: #cdd3e4;
+  --accent: #2f4bff;
+  --accent-ink: #ffffff;
+  --pop: #ffd23f;
+  --radius: 10px;
+  --head: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15163a;
+    --surface: #1f2150;
+    --ink: #eef0ff;
+    --muted: #a3a8d6;
+    --line: #34377a;
+    --accent: #7d8cff;
+    --accent-ink: #12133a;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.5 var(--body); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.top {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; gap: 12px; align-items: center;
+  padding: 12px clamp(12px, 4vw, 40px);
+  background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.brand { font: 800 1.4rem/1 var(--head); color: var(--ink); text-decoration: none; margin-right: 8px; white-space: nowrap; }
+.search { flex: 1; min-width: 0; }
+#search, #sort {
+  width: 100%; padding: 10px 14px; border-radius: var(--radius);
+  border: 1.5px solid var(--line); background: var(--surface);
+}
+#sort { width: auto; }
+
+main { padding: 20px clamp(12px, 4vw, 40px) 60px; max-width: 1400px; margin: 0 auto; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid var(--line); background: var(--surface);
+}
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.count { color: var(--muted); margin: 16px 0 12px; }
+
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.card {
+  display: flex; flex-direction: column; text-align: left; padding: 0; cursor: pointer;
+  background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); overflow: hidden;
+}
+.card:hover { border-color: var(--accent); }
+.thumb {
+  aspect-ratio: 4 / 3; display: grid; place-items: center; overflow: hidden;
+  font: 800 4rem/1 var(--head); color: rgba(255,255,255,.92);
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.meta { padding: 10px 12px 12px; }
+.meta h3 { margin: 0; font: 800 1.05rem/1.2 var(--head); }
+.meta span { display: inline-block; margin-top: 6px; padding: 1px 8px; border-radius: 4px; background: var(--pop); color: #2a2200; font-size: .8rem; font-weight: 600; }
+
+.empty { text-align: center; padding: 60px 0; color: var(--muted); }
+.empty button, .player-bar button {
+  padding: 8px 14px; border-radius: var(--radius); cursor: pointer;
+  border: 1.5px solid var(--line); background: var(--surface);
+}
+.empty button:hover, .player-bar button:hover { border-color: var(--accent); }
+
+.player { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; background: var(--bg); }
+.player[hidden], [hidden] { display: none !important; }
+.player-bar { display: flex; align-items: center; gap: 10px; padding: 10px clamp(12px, 3vw, 24px); border-bottom: 1px solid var(--line); }
+.player-bar h2 { flex: 1; margin: 0; font: 800 1.1rem/1.2 var(--head); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stage { flex: 1; min-height: 0; background: #000; }
+.stage iframe { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+.stage:fullscreen { background: #000; }
+/* fallback for browsers (iOS Safari) that can't fullscreen a div */
+.player.pseudo-fs .player-bar { display: none; }
+.player.pseudo-fs { z-index: 100; }
+
+@media (max-width: 560px) {
+  .brand { display: none; }
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card, .chip { transition: border-color .15s; }
+}
