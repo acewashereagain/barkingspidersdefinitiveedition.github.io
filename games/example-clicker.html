@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example Clicker</title>
+  <meta name="game:category" content="Casual">
+  <meta name="game:tags" content="clicker, example">
+  <style>
+    html,body{margin:0;height:100%;display:grid;place-items:center;background:#101225;color:#fff;font-family:system-ui,sans-serif}
+    button{font-size:2rem;padding:1rem 2rem;border-radius:12px;border:0;cursor:pointer;background:#ffd23f}
+  </style>
+</head>
+<body>
+  <div style="text-align:center">
+    <h1>Score: <span id="s">0</span></h1>
+    <button onclick="document.getElementById('s').textContent=++n" id="b">Click me</button>
+  </div>
+  <script>var n=0;</script>
+</body>
+</html>
