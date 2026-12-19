@@ -1,0 +1,321 @@
+[
+  {
+    "id": "3d-flight-simulator",
+    "title": "3D Flight Simulator",
+    "path": "games/3D-flight-simulator.html",
+    "category": "Simulation",
+    "tags": [
+      "flying",
+      "planes"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "balatro",
+    "title": "Balatro",
+    "path": "games/balatro.html",
+    "category": "Card",
+    "tags": [
+      "poker",
+      "roguelike"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "games",
+    "title": "Balatro Modded",
+    "path": "games/games.html",
+    "category": "Card",
+    "tags": [
+      "poker",
+      "mod"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "bank-robbery-2",
+    "title": "Bank Robbery 2",
+    "path": "games/bank-robbery-2.html",
+    "category": "Action",
+    "tags": [
+      "heist"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "bank-robbery-3",
+    "title": "Bank Robbery 3",
+    "path": "games/bank-robbery-3.html",
+    "category": "Action",
+    "tags": [
+      "heist"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "beemovie",
+    "title": "Bee Movie",
+    "path": "games/beemovie.html",
+    "category": "Casual",
+    "tags": [],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "bloons-td-5",
+    "title": "Bloons TD 5",
+    "path": "games/bloons-TD-5.html",
+    "category": "Strategy",
+    "tags": [
+      "tower defense"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "cruelty",
+    "title": "Cruelty Squad",
+    "path": "games/cruelty.html",
+    "category": "Shooter",
+    "tags": [
+      "fps",
+      "stealth"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "drift",
+    "title": "Drift",
+    "path": "games/drift.html",
+    "category": "Racing",
+    "tags": [
+      "cars"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "five-nights-at-epstein-s",
+    "title": "Five Nights at Epstein's",
+    "path": "games/Five%20Nights%20at%20Epstein%27s.html",
+    "category": "Horror",
+    "tags": [
+      "fnaf",
+      "survival"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "gang-beasts",
+    "title": "Gang Beasts",
+    "path": "games/Gang%20Beasts.html",
+    "category": "Party",
+    "tags": [
+      "multiplayer",
+      "physics"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "hl-main",
+    "title": "Half-Life",
+    "path": "games/hl-main.html",
+    "category": "Shooter",
+    "tags": [
+      "fps",
+      "half-life"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "hl2",
+    "title": "Half-Life 2",
+    "path": "games/hl2.html",
+    "category": "Shooter",
+    "tags": [
+      "fps",
+      "half-life"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "hlof",
+    "title": "Half-Life: Opposing Force",
+    "path": "games/hlof.html",
+    "category": "Shooter",
+    "tags": [
+      "fps",
+      "half-life"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "path": "games/Hollow%20Knight.html",
+    "category": "Platformer",
+    "tags": [
+      "metroidvania"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "ppg",
+    "title": "People Playground",
+    "path": "games/ppg.html",
+    "category": "Sandbox",
+    "tags": [
+      "physics"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "people-playground",
+    "title": "People Playground (Alt)",
+    "path": "games/People%20Playground.html",
+    "category": "Sandbox",
+    "tags": [
+      "physics"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "portal2",
+    "title": "Portal 2",
+    "path": "games/portal2.html",
+    "category": "Puzzle",
+    "tags": [
+      "first person"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "chunks",
+    "title": "Postal 2",
+    "path": "games/chunks.html",
+    "category": "Shooter",
+    "tags": [
+      "fps"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "raft",
+    "title": "Raft",
+    "path": "games/raft.html",
+    "category": "Survival",
+    "tags": [
+      "ocean"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "rocketleague",
+    "title": "Rocket League",
+    "path": "games/rocketleague.html",
+    "category": "Sports",
+    "tags": [
+      "cars",
+      "soccer"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "slimeranchers",
+    "title": "Slime Rancher",
+    "path": "games/slimeranchers.html",
+    "category": "Simulation",
+    "tags": [
+      "farming"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "stardewvalley",
+    "title": "Stardew Valley",
+    "path": "games/stardewvalley.html",
+    "category": "Simulation",
+    "tags": [
+      "farming",
+      "rpg"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "superflight",
+    "title": "Superflight",
+    "path": "games/superflight.html",
+    "category": "Arcade",
+    "tags": [
+      "flying"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "superhot",
+    "title": "Superhot",
+    "path": "games/superhot.html",
+    "category": "Shooter",
+    "tags": [
+      "fps",
+      "time"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "team-fortress-2",
+    "title": "Team Fortress 2",
+    "path": "games/Team%20Fortress%202.html",
+    "category": "Shooter",
+    "tags": [
+      "fps",
+      "multiplayer"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "tiny-fishing",
+    "title": "Tiny Fishing",
+    "path": "games/tiny-fishing.html",
+    "category": "Casual",
+    "tags": [
+      "idle"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "worldbox",
+    "title": "WorldBox",
+    "path": "games/worldbox.html",
+    "category": "Sandbox",
+    "tags": [
+      "god game"
+    ],
+    "thumbnail": "",
+    "added": "2026-12-19"
+  }
+]
