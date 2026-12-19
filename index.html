@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gmail</title>
+  <meta name="description" content="Browse and play browser games. Search, filter by category, and play fullscreen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" id="brand">Barking Spiders</a>
+    <div class="search">
+      <label class="sr" for="search">Search games</label>
+      <input id="search" type="search" placeholder="Search games" autocomplete="off">
+    </div>
+    <select id="sort" aria-label="Sort games">
+      <option value="az">A to Z</option>
+      <option value="za">Z to A</option>
+      <option value="new">Newest first</option>
+    </select>
+  </header>
+
+  <main id="browse">
+    <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p>No games match that search.</p>
+      <button id="reset" type="button">Clear search and filters</button>
+    </div>
+  </main>
+
+  <section id="player" class="player" hidden aria-label="Game player">
+    <div class="player-bar">
+      <button id="back" type="button">Back to games</button>
+      <h2 id="player-title"></h2>
+      <button id="reload" type="button">Restart</button>
+      <button id="fs" type="button">Fullscreen</button>
+    </div>
+    <div class="stage" id="stage">
+      <iframe id="frame" title="Game" allow="fullscreen; gamepad; autoplay; clipboard-write" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
